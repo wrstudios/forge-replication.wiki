@@ -2,7 +2,67 @@ The Forge Replication API is built on [GraphQL](https://graphql.org), a modern A
 
 After obtaining your Authorization Token you can explore the Replication API easily with common tools that support GraphQL queries such as [Postman](https://www.getpostman.com), [Insomnia](https://insomnia.rest) or [GraphiQL](https://electronjs.org/apps/graphiql).
 
-The Forge Replication API also returns results in [RESO Data Dictionary](https://www.reso.org/data-dictionary/) format.
+The Forge Replication API also returns Listing and Agent results in [RESO Data Dictionary](https://www.reso.org/data-dictionary/) format.
+
+
+***
+
+# Getting Started
+
+You'll need to send your API token an authorization header with each request:
+
+```
+Authorization: Bearer %TOKEN%
+```
+
+
+***
+
+# Get MLS List
+
+Here's a query to get a look at every MLS you have access to.
+
+```graphql
+query GetMLSList {
+    mlses {
+        key
+        name
+        address
+        state
+    }
+}
+```
+
+Response:
+
+```json
+{
+    "data": {
+        "mlses": [
+            {
+                "key": "armls",
+                "name": "Arizona MLS",
+                "address": null,
+                "state": [
+                    "Arizona"
+                ]
+            },
+            {
+                "key": "rmls",
+                "name": "Regional MLS",
+                "address": null,
+                "state": [
+                    "Oregon",
+                    "Washington"
+                ]
+            }
+        ]
+    }
+}
+```
+
+
+***
 
 # Replicate Listings
 
