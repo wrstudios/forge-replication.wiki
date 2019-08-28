@@ -28,7 +28,7 @@ query GetMLSList {
 }
 ```
 
-Response:
+Example Response:
 
 ```json
 {
