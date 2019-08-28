@@ -5,8 +5,6 @@ After obtaining your Authorization Token you can explore the Replication API eas
 The Forge Replication API also returns Listing and Agent results in [RESO Data Dictionary](https://www.reso.org/data-dictionary/) format.
 
 
-***
-
 # Getting Started
 
 You'll need to send your API token an authorization header with each request:
@@ -14,9 +12,6 @@ You'll need to send your API token an authorization header with each request:
 ```
 Authorization: Bearer %TOKEN%
 ```
-
-
-***
 
 # Get MLS List
 
@@ -61,8 +56,6 @@ Response:
 }
 ```
 
-
-***
 
 # Replicate Listings
 
