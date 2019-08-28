@@ -150,3 +150,76 @@ Forge will always provide an array of urls for `Photos`.
 **Results Array**
 
 The main thing to note here is that the results array is set to return 500 records. This is not configurable. Our aim is to provide the fastest, most robust experience possible. This allows the server to anticipate what's going to been needed next to provide a higher level of service.
+
+Example Listing Result:
+
+```json
+                   {
+                        "DELETED": null,
+                        "ListingId": "140345",
+                        "ListingKey": "1102414",
+                        "UnparsedAddress": "LOT 43 BOBCAT CIRCLE",
+                        "City": "Red Lodge",
+                        "StateOrProvince": "MT",
+                        "PostalCode": "59068",
+                        "ListDate": "2004-02-04T00:00:00",
+                        "StandardStatus": "Withdrawn",
+                        "ListPrice": 27500,
+                        "CloseDate": null,
+                        "BedroomsTotal": null,
+                        "BathroomsTotalInteger": null,
+                        "Remarks": "Terrific view of the mountains.",
+                        "Latitude": 45.162238,
+                        "Longitude": -109.260524,
+                        "ForgeFeatures": [
+                            {
+                                "name": "Disclosure",
+                                "value": "Not on File"
+                            },
+                            {
+                                "name": "Electric",
+                                "value": "Available"
+                            },
+                            {
+                                "name": "Gas",
+                                "value": "Available"
+                            },
+                            {
+                                "name": "Lot Description",
+                                "value": "Golf Course, Level"
+                            },
+                            {
+                                "name": "Lot Num",
+                                "value": "43"
+                            },
+                            {
+                                "name": "Numberof Lots",
+                                "value": "1"
+                            },
+                            {
+                                "name": "Restrictions",
+                                "value": "See Deed"
+                            },
+                            {
+                                "name": "Road Frontage",
+                                "value": "75"
+                            },
+                            {
+                                "name": "Sewer",
+                                "value": "In Street, Stubbed In"
+                            },
+                            {
+                                "name": "Topography",
+                                "value": "Level"
+                            },
+                            {
+                                "name": "Water",
+                                "value": "In Street, Stubbed In"
+                            },
+                            {
+                                "name": "Zone",
+                                "value": "Residential 9600"
+                            }
+                        ]
+                    }
+```
