@@ -7,7 +7,7 @@ The Forge Replication API also returns Listing and Agent results in [RESO Data D
 
 # Getting Started
 
-You'll need to send your API token an authorization header with each request:
+You'll need to send your API token in an authorization header with each request:
 
 ```
 Authorization: Bearer %TOKEN%
