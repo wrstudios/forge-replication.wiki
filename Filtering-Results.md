@@ -1,4 +1,6 @@
-You may only want to get results that meet a specific criteria. This is possible by supplying a filter with your query.  Here's an example:
+You may only want to get results that meet a specific criteria. This is possible by supplying a filter with your query. If you do want to filter the results, it's suggested to ALWAYS send the same filters.
+
+Here's an example:
 
 ```graphql
 
